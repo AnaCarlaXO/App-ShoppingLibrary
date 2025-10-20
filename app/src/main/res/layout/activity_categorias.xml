@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_background"
+    tools:context=".Categorias">
+
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/search_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="36dp"
+        android:background="@drawable/rounded_search_background_dark"
+        app:queryHint="@string/hint_search"
+        app:iconifiedByDefault="false"
+        app:searchIcon="@drawable/search"
+        android:theme="@style/DarkSearchViewStyle"
+        app:queryBackground="@android:color/transparent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@+id/search_bar"
+        app:layout_constraintBottom_toTopOf="@+id/bottom_navigation_bar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="16dp">
+
+            <TextView
+                android:id="@+id/label_categories"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:text="@string/categories_title"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginBottom="24dp" />
+
+            <GridLayout
+                android:id="@+id/category_grid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:alignmentMode="alignBounds"
+                android:columnOrderPreserved="false"
+                android:useDefaultMargins="false"
+                android:paddingHorizontal="8dp">
+
+                <TextView
+                    style="@style/CategoryGridButtonStyle"
+                    android:text="@string/category_infantil"
+                    android:layout_columnWeight="1"
+                    android:layout_width="0dp"/>
+
+                <TextView
+                    style="@style/CategoryGridButtonStyle"
+                    android:text="@string/category_romance_grid"
+                    android:layout_columnWeight="1"
+                    android:layout_width="0dp"/>
+
+                <TextView
+                    style="@style/CategoryGridButtonStyle"
+                    android:text="@string/category_classicos"
+                    android:layout_columnWeight="1"
+                    android:layout_width="0dp"/>
+
+                <TextView
+                    style="@style/CategoryGridButtonStyle"
+                    android:text="@string/category_magia"
+                    android:layout_columnWeight="1"
+                    android:layout_width="0dp"/>
+
+                <TextView
+                    style="@style/CategoryGridButtonStyle"
+                    android:text="@string/category_crimes"
+                    android:layout_columnWeight="1"
+                    android:layout_width="0dp"/>
+
+                <TextView
+                    style="@style/CategoryGridButtonStyle"
+                    android:text="@string/category_terror"
+                    android:layout_columnWeight="1"
+                    android:layout_width="0dp"/>
+
+            </GridLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        app:itemIconTint="@color/bottom_nav_selector"
+        app:itemTextColor="@color/bottom_nav_selector"
+        app:itemIconSize="28dp"
+        app:labelVisibilityMode="unlabeled"
+        app:menu="@menu/bottom_nav_menu"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

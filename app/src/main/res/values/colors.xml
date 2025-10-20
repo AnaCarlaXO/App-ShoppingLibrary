@@ -1,0 +1,21 @@
+<resources>
+    //tela inicial
+    <color name="black_darkside">#000000</color>
+    <color name="dark_red_button">#B3261E</color>
+    <color name="white">#FFFFFF</color>
+
+    //tela login
+    <color name="light_background">#F5F5F5</color>
+    <color name="black">#000000</color>
+    <color name="dark_blue_link">#1976D2</color>
+    <color name="light_gray_border">#CCCCCC</color>
+
+    //tela home
+    <color name="category_normal_text">#666666</color>
+    <color name="category_normal_background">#E0E0E0</color>
+    <color name="dark_red_highlight">#C7082A</color>
+
+    //tela detalhes
+    <color name="medium_gray_text">#6A6A6A</color>
+
+</resources>
