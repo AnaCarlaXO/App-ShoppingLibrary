@@ -1,0 +1,62 @@
+<resources>
+    //tela principal
+    <string name="app_name">DarksideApp</string>
+    <string name="welcome_text">Algumas histórias foram feitas para assombrar. Outras, para salvar.</string>
+    <string name="enter_button_text">Entrar</string>
+
+    //tela login
+    <string name="login_title">Entrar</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Senha</string>
+    <string name="button_login">Entrar</string>
+    <string name="button_create_account">Criar Conta</string>
+    <string name="text_forgot_password">Esqueceu a Senha?</string>
+
+    //tela recuperar senha
+    <string name="recover_password_title">Recuperar Senha</string>
+    <string name="button_confirm">Confirmar</string>
+
+    //tela criar conta
+    <string name="create_account_title">Criar Conta</string>
+    <string name="label_name">Nome</string>
+
+    //tela home
+    <string name="hint_search">Pesquisa</string>
+    <string name="promo_tag">Promo</string>
+    <string name="promo_text_multiline">Compre um e ganhe\noutro GRÁTIS</string>
+    <string name="category_all">Todos</string>
+    <string name="category_children">Infantil</string>
+    <string name="category_suspense">Suspense</string>
+    <string name="category_romance">Romance</string>
+    <string name="category_horror">Terror</string>
+    <string name="book_cover_description">Capa do Livro</string>
+    <string name="add_to_favorites_description">Adicionar aos favoritos</string>
+
+    //tela detalhe
+    <string name="details_title">Detalhe</string>
+    <string name="button_back_description">Voltar</string>
+    <string name="price_label">Preço</string>
+    <string name="description_title">Descrição</string>
+    <string name="mephisto_description_text">Em 1936, o alemão Klaus Mann publicou Mefisto, romance centrado em um pacto fáustico diretamente ligado à obra de Goethe. No livro é abordada a ascensão do nazismo na Alemanha e a corrupção de um ator ambicioso que se vende ao regime.</string>
+    <string name="read_more_button">Read More</string>
+    <string name="info_title">Info</string>
+    <string name="pages_label">Número de Páginas</string>
+    <string name="author_label">Autor</string>
+    <string name="isbn_label">Isbn</string>
+    <string name="buy_button">Comprar</string>
+
+    //tela favoritos
+    <string name="favorites_title">Favoritos</string>
+    <string name="items_label">Itens</string>
+    <string name="select_all_button">Selecionar todos</string>
+    <string name="send_to_cart_button">Enviar para o Carrinho</string>
+
+    //tela categorias
+    <string name="categories_title">Categorias</string>
+    <string name="category_infantil">Infantis</string>
+    <string name="category_romance_grid">Romance</string>
+    <string name="category_classicos">Clássicos</string>
+    <string name="category_magia">Magia e Bruxaria</string>
+    <string name="category_crimes">Crimes e Investigação</string>
+    <string name="category_terror">Terror e Suspense</string>
+</resources>
